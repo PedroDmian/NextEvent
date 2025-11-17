@@ -9,6 +9,8 @@ export default defineConfig({
                 'resources/js/app.js',
                 'resources/js/users.js',
                 'resources/js/activities.js',
+                'resources/js/events.js',
+                'resources/js/events-create.js',
             ],
             refresh: true,
         }),

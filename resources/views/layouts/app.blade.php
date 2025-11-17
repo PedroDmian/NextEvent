@@ -19,6 +19,10 @@
         <script src="https://cdn.datatables.net/2.3.4/js/dataTables.js"></script>
         <script src="https://cdn.datatables.net/2.3.4/js/dataTables.tailwindcss.js"></script>
         <script src="https://cdn.tailwindcss.com"></script>
+        
+        {{-- Libraries --}}
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
     </head>
     <body class="font-sans antialiased">
         <div class="min-h-screen bg-gray-100 dark:bg-gray-900">

@@ -32,6 +32,10 @@ Route::middleware('auth')->group(function () {
     Route::delete('activities/{id}', [ActivitiesController::class, 'destroy'])->name('activities.destroy');
 
     Route::get('events', [EventsController::class, 'index'])->name('events');
+    Route::get('events/create', [EventsController::class, 'create'])->name('events.create');
+    Route::get('events/edit/{id}', [EventsController::class, 'edit'])->name('events.edit');
+    Route::post('events', [EventsController::class, 'store'])->name('events.store');
+    Route::delete('events/{id}', [EventsController::class, 'destroy'])->name('events.destroy');
 });
 
 require __DIR__.'/auth.php';
